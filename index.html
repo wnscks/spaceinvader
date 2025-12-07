@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Space Invaders</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="game-container">
+        <canvas id="gameCanvas" width="800" height="600"></canvas>
+        
+        <div id="ui-layer">
+            <div id="header-ui">
+                <div class="ui-group">
+                    <span class="label">SCORE</span>
+                    <span id="score">0</span>
+                </div>
+                <div class="ui-group">
+                    <span class="label">LEVEL</span>
+                    <span id="level">1</span>
+                </div>
+                <div id="item-display" class="hidden">
+                    <span class="label">ITEM:</span>
+                    <span id="item-name"></span>
+                </div>
+            </div>
+            
+            <div id="bottom-ui">
+                <div class="ui-group">
+                    <span class="label">LIVES</span>
+                    <span id="lives">3</span>
+                </div>
+            </div>
+
+            <div id="start-screen" class="overlay">
+                <h1>SPACE INVADERS</h1>
+                <p class="blink">PRESS SPACE TO START</p>
+                <p class="mobile-hint">(OR TAP SCREEN)</p>
+            </div>
+
+            <div id="game-over-screen" class="overlay hidden">
+                <h1 class="red">GAME OVER</h1>
+                <p>FINAL SCORE: <span id="final-score">0</span></p>
+                <p class="blink">PRESS SPACE TO RESTART</p>
+            </div>
+
+             <div id="win-screen" class="overlay hidden">
+                <h1 class="green">MISSION COMPLETE!</h1>
+                <p>YOU SAVED THE GALAXY</p>
+                <p>FINAL SCORE: <span id="win-score">0</span></p>
+                <p class="blink">PRESS SPACE TO RESTART</p>
+            </div>
+        </div>
+
+        <div id="mobile-controls">
+            <div class="d-pad">
+                <button id="btn-left">◀</button>
+                <button id="btn-right">▶</button>
+            </div>
+            <button id="btn-fire">FIRE</button>
+        </div>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>
